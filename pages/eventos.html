@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Eventos - TrackBazar</title>
+
+    <meta name="description"
+        content="Eventos organizados con TrackBazar. Sonido en vivo, producción musical y gestión profesional de shows.">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/img/favicon.ico" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark header">
+        <div class="container-fluid">
+
+            <a class="navbar-brand d-flex align-items-center" href="/pages/index.html">
+                <img src="../assets/img/logo.png" alt="Logo TrackBazar" class="logo me-2">
+                <span class="titulo-pagina mb-0">TrackBazar</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTrackBazar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarTrackBazar">
+                <form class="d-flex ms-lg-3 my-3 my-lg-0">
+                    <input type="text" class="form-control barra-busqueda" placeholder="Buscar beats, música...">
+                </form>
+
+                <div class="ms-lg-auto d-flex flex-column flex-lg-row gap-2 my-3 my-lg-0">
+                    <button class="btn btn-outline-light btn-cart">🛒</button>
+                    <button class="btn btn-outline-light btn-login">Iniciar Sesión</button>
+                    <button class="btn btn-primary btn-signup">Registrarse</button>
+                </div>
+            </div>
+
+        </div>
+    </nav>
+</header>
+
+<!-- CONTENIDO PRINCIPAL -->
+<main class="eventos-track">
+
+    <div class="eventos-track-inner">
+
+        <h2 class="eventos-titulo">Eventos organizados con TrackBazar</h2>
+
+        <p class="eventos-descripcion">
+            Hemos trabajado con artistas nacionales e internacionales, preparando sonido en vivo,
+            escenario técnico y producción completa de shows en diversas ciudades.
+        </p>
+
+    <!-- Línea divisoria -->
+        <div class="musica-divider"></div>
+
+        <!-- Título de próximos eventos CENTRADO -->
+        <h2 class="eventos-subtitulo">Próximos eventos</h2>
+
+        <!-- GRID DE TARJETAS -->
+        <div class="eventos-grid">
+
+            <!-- Tarjeta 1 -->
+            <div class="evento-card">
+                <img src="../assets/img/eclipse.jpg" class="evento-img" alt="Banda Eclipse">
+                <h3 class="evento-nombre">Banda Eclipse</h3>
+                <p class="evento-ciudad">Buenos Aires, Argentina</p>
+            </div>
+
+            <!-- Tarjeta 2 -->
+            <div class="evento-card">
+                <img src="../assets/img/midnight.jpg" class="evento-img" alt="Midnight Frequency">
+                <h3 class="evento-nombre">Midnight Frequency</h3>
+                <p class="evento-ciudad">Montevideo, Uruguay</p>
+            </div>
+
+            <!-- Tarjeta 3 -->
+            <div class="evento-card">
+                <img src="../assets/img/nova.jpg" class="evento-img" alt="Nova Wave">
+                <h3 class="evento-nombre">Nova Wave</h3>
+                <p class="evento-ciudad">Santiago, Chile</p>
+            </div>
+
+            <!-- Tarjeta 4 -->
+            <div class="evento-card">
+                <img src="../assets/img/redskyline.jpg" class="evento-img" alt="Red Skyline">
+                <h3 class="evento-nombre">Red Skyline</h3>
+                <p class="evento-ciudad">Córdoba, Argentina</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-contenido">
+
+        <div class="footer-logo">
+            <img src="../assets/img/logo.png" alt="Logo TrackBazar" class="logo-footer">
+            <h3>TrackBazar</h3>
+        </div>
+
+        <div class="footer-columna">
+            <h4>Empresa</h4>
+            <ul>
+                <li><a href="#">Cómo funciona</a></li>
+                <li><a href="#">Precios</a></li>
+                <li><a href="#">Documentación</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-columna">
+            <h4>Sobre</h4>
+            <ul>
+                <li><a href="#">Términos y Condiciones</a></li>
+                <li><a href="#">Política de Privacidad</a></li>
+            </ul>
+
+            <div class="redes-sociales">
+                <a href="#"><img src="../assets/img/logo-x.jpg"></a>
+                <a href="#"><img src="../assets/img/logo-facebook.png"></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>Copyright © 2025 TrackBazar</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

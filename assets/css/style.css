@@ -6,13 +6,9 @@ html{
 }
 
 .header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 50px;
-    background-color: #000000;
+    background-color: #000000;   
     color: #F1FAEE;
-    position: relative; 
+    padding: 10px 50px;          
 }
 
 body {
@@ -28,38 +24,25 @@ body {
     height: 40px;  
 }
 
-
-.logo-buscar {
-    display: flex;
-    align-items: center;
-    gap: 20px;
+.titulo-pagina {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0;
 }
 
 /* Barra de búsqueda */
-.barra-busqueda {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
+.navbar .barra-busqueda {
+    position: static;        
+    transform: none;
     padding: 8px 15px;
     border-radius: 5px;
     border: none;
-    width: 600px;
-    max-width: 60%;
+    width: 100%;
+    max-width: 300px;
 }
 
-/* Botones del header */
-.header-buttons {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-}
-
-.header-buttons button {
-    padding: 8px 15px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-weight: bold;
+.bg-dark {
+    background-color: #111111 !important;
 }
 
 .btn-cart {
@@ -77,6 +60,11 @@ body {
 .btn-signup {
     background-color: #E63946;
     color: #F1FAEE;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
 }
 
 .seccion-principal {
@@ -416,5 +404,592 @@ body {
     background-color: rgba(0, 0, 0, 0.75);
     padding: 2px;
     border-radius: 0 0 10px 10px;
+}
+
+/* Títulos dentro de las tarjetas */
+.item-catalogo h4 {
+    font-size: 16px;       
+    margin: 0;
+    padding: 5px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: #F1FAEE;
+}
+
+/* Subtítulo (autor) */
+.item-catalogo p {
+    font-size: 14px;
+    margin: 0;
+    color: #ddd;
+}
+
+/* SECCION DE MEZCLA Y MASTERING */
+
+.mezcla-main {
+    padding: 0 0 60px;
+    background-color: #070707;
+    color: #F1FAEE;
+}
+
+
+.mezcla-intro-wrap {
+    width: 100%;
+    background: linear-gradient(
+        135deg,
+        #180e0e 0%,
+        #800404 40%,
+        #3a2323 100%
+    );
+    padding: 80px 0 0;
+    margin-bottom: 40px;
+}
+
+
+.mezcla-intro {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    padding: 40px 50px;
+
+    background: linear-gradient(
+        135deg,
+        #1a0000 0%,
+        #390000 40%,
+        #5e0000 100%
+    );
+    border-radius: 12px;
+    border: 1px solid rgba(255, 60, 60, 0.15);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+
+    color: #F1FAEE;
+}
+
+
+.mezcla-divider {
+    width: 100%;
+    height: 5px;
+    background: rgba(255, 230, 230, 0.25);
+    margin-top: 40px;
+}
+
+/* Contenedor de tarjetas */
+.mezcla-servicios {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+/* Cada tarjeta de servicio */
+.servicio-card {
+    background-color: #111111;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.45);
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Imagen superior de la tarjeta */
+.servicio-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Título de tarjeta */
+.servicio-titulo {
+    padding: 40px 26px 10px;
+    font-size: 30px;
+    color: #F1FAEE;
+    text-align: center;
+}
+
+/* Texto de tarjeta */
+.servicio-texto {
+    padding: 0 26px 26px;
+    font-size: 15px;
+    color: #d4d4d4;
+    line-height: 1.6;
+    text-align: center;
+    font-style: italic;
+}
+
+/* Título dentro de la tarjeta de intro */
+.mezcla-intro .mezcla-titulo {
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Descripción dentro de la tarjeta de intro */
+.mezcla-intro .mezcla-descripcion {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #f5f5f5;
+    max-width: 850px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+/* ================================
+    SECCIÓN MÚSICA PERSONALIZADA
+   ================================ */
+
+.musica-personalizada-main {
+    padding: 0px 0 80px;
+    background-color: #0e0e0e; 
+    color: #F1FAEE;
+}
+
+/* Bloque general de la sección */
+.seccion-musica-personalizada {
+    width: 100%;
+    padding: 80px 0 100px;
+
+
+    background: linear-gradient(
+        135deg,
+        #0f0101 0%,
+        #130606 40%,
+        #000000 100%
+    );
+
+    position: relative;
+}
+
+.contenedor-musica-personalizada {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Título y descripción */
+.titulo-musica-personalizada {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.descripcion-musica-personalizada {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #dddddd;
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+/* Contenedor de tarjetas */
+.tarjetas-musica-personalizada {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Tarjeta individual */
+.tarjeta-musica {
+    background: radial-gradient(circle at top, rgba(230, 57, 70, 0.22) 0, #111111 55%);
+    border-radius: 12px;
+    padding: 26px 24px 28px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.45);
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+/* Título de cada tarjeta */
+.tarjeta-titulo {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #F1FAEE;
+}
+
+/* Texto de cada tarjeta */
+.tarjeta-texto {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #d4d4d4;
+    margin: 0;
+}
+
+.tarjeta-img {
+    width: 100%;
+    height: 180px;        
+    object-fit: cover;    
+    border-radius: 8px;
+    margin: 12px 0 20px;  
+    box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+
+/* ================================
+    MÚSICA PERSONALIZADA — SECCIÓN 2
+   ================================ */
+
+.musica-divider {
+    width: 100%;
+    height: 5px;
+    background: rgba(31, 30, 30, 0.774);
+    margin: 0px 0;
+}
+
+.musica-eventos {
+    width: 100%;
+    padding: 80px 0 120px;
+    background: url("../img/djset.jpg") center center / cover no-repeat;
+    position: relative;
+}
+
+.musica-eventos::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 0;
+}
+
+/* Contenido dentro del fondo */
+.musica-eventos-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.musica-eventos-titulo {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.musica-eventos-descripcion {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #dddddd;
+    max-width: 800px;
+    margin: 0 auto 30px;
+}
+
+/* Video */
+.musica-video-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.45);
+}
+
+.musica-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border: none;
+}
+
+/* ================================
+    MÚSICA PERSONALIZADA — SECCIÓN 3
+   ================================ */
+
+
+.grabaciones-reales {
+    width: 100%;
+    padding: 80px 0 110px;
+    background: linear-gradient(
+        135deg,
+        #0f0101 0%,
+        #130606 40%,
+        #000000 100%
+    );
+    display: flex;
+    justify-content: center;
+}
+
+.grabaciones-reales-inner {
+    max-width: 1000px;
+    width: 100%;
+    padding: 0 20px;
+    text-align: center;
+    margin: 0 auto;
+}
+.grabaciones-reales-titulo {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.grabaciones-reales-descripcion {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #dddddd;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.grabaciones-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 40px; 
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ================================
+    GRABACIONES — GRID DE INSUMOS
+   ================================ */
+
+.grabaciones-grid {
+    max-width: 900px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 40px;
+}
+
+.insumo-card {
+    background-color: #111;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.45);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    padding-bottom: 20px;
+}
+
+.insumo-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.55);
+}
+
+.insumo-img {
+    width: 100%;
+    height: 230px; 
+    object-fit: cover;
+}
+
+.insumo-nombre {
+    font-size: 18px;
+    margin-top: 12px;
+    font-weight: 600;
+    color: #f1f1f1;
+}
+
+/* ================================
+    SECCIÓN EVENTOS
+   ================================ */
+
+.eventos-track {
+    width: 100%;
+    padding: 80px 0 100px;
+    background: linear-gradient(135deg, #0f0f0f 0%, #1a0000 45%, #000000 100%);
+    display: flex;
+    justify-content: center;
+}
+
+.eventos-track-inner {
+    max-width: 1100px;
+    width: 100%;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.eventos-titulo {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.eventos-descripcion {
+    font-size: 16px;
+    color: #dddddd;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.7;
+}
+
+/* GRID */
+.eventos-grid {
+    display: grid;
+    gap: 40px;
+    grid-template-columns: repeat(2, 1fr);  
+    max-width: 900px;
+    margin: 30px auto 0;
+}
+
+/* TARJETAS */
+.evento-card {
+    background-color: #111;
+    border-radius: 12px;
+    padding-bottom: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.08);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.45);
+    transition: transform 0.3s ease;
+}
+
+.eventos-subtitulo {
+    font-size: 26px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+
+.evento-card:hover {
+    transform: scale(1.03);
+}
+
+.evento-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.evento-nombre {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    margin-top: 14px;
+}
+
+.evento-ciudad {
+    font-size: 15px;
+    color: #ccc;
+    margin-top: 4px;
+}
+
+
+
+/* ---------- MEDIA QUERIES ---------- */
+
+/* Mobile: navbar */
+@media (max-width: 991.98px) { 
+    .navbar .barra-busqueda {
+        max-width: 100%;
+    }
+
+    .navbar .btn-cart,
+    .navbar .btn-login,
+    .navbar .btn-signup {
+        width: 100%;
+    }
+}
+
+/* Mobile: mezcla y tarjetas */
+@media (max-width: 768px) {
+
+    .mezcla-intro {
+        margin: 0 16px 40px;
+        padding: 30px 20px;
+    }
+
+    .mezcla-intro .mezcla-titulo {
+        font-size: 32px;
+    }
+
+    .mezcla-intro .mezcla-descripcion {
+        font-size: 15px;
+    }
+
+    .mezcla-servicios {
+        margin: 0 16px 40px;
+        gap: 40px;
+    }
+
+    .servicio-titulo {
+        font-size: 22px;
+        padding: 24px 18px 8px;
+    }
+
+    .servicio-texto {
+        padding: 0 18px 20px;
+        font-size: 14px;
+    }
+
+    .servicio-img {
+        height: 180px;
+    }
+
+    /* Música personalizada – mobile */
+    .musica-personalizada-main {
+        padding: 40px 0 60px;
+    }
+
+    .titulo-musica-personalizada {
+        font-size: 26px;
+    }
+
+    .descripcion-musica-personalizada {
+        font-size: 15px;
+        margin-bottom: 32px;
+    }
+
+    .tarjeta-musica {
+        padding: 22px 18px 24px;
+    }
+
+    /* Grabaciones –  */
+    .grabaciones-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+    }
+
+    .insumo-img {
+        height: 200px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+
+    .navbar .collapse {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .navbar form {
+        flex-grow: 1;
+        display: flex;
+        justify-content: center;
+        margin: 20px;
+    }
+
+    .navbar .barra-busqueda {
+        width: 100%;
+        max-width: 500px;
+        padding: 10px;
+    }
+
+    /* Música personalizada */
+    .tarjetas-musica-personalizada {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .tarjeta-musica {
+        flex: 1;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .eventos-grid {
+        grid-template-columns: 1fr !important;
+        gap: 24px;
+    }
 }
 

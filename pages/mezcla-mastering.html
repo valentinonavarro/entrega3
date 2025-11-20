@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mezcla y mastering - TrackBazar</title>
+
+    <!-- Descripción -->
+    <meta name="description"
+        content="Servicios de mezcla y mastering profesional para llevar tus canciones al siguiente nivel en TrackBazar.">
+
+    <!-- Favicon -->
+    <link rel="icon" href="../assets/img/favicon.ico" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+
+    <!-- Tu CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER CON NAVBAR BOOTSTRAP -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark header">
+            <div class="container-fluid">
+                <!-- Logo + título -->
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="../assets/img/logo.png" alt="Logo TrackBazar" class="logo me-2">
+                    <span class="titulo-pagina mb-0">TrackBazar</span>
+                </a>
+
+                <!-- Botón hamburguesa (solo mobile) -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarTrackBazar" aria-controls="navbarTrackBazar" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Contenido colapsable: buscador + botones -->
+                <div class="collapse navbar-collapse" id="navbarTrackBazar">
+                    <!-- Buscador -->
+                    <form class="d-flex ms-lg-3 my-3 my-lg-0" role="search">
+                        <input type="text" class="form-control barra-busqueda"
+                            placeholder="Buscar beats, música..." aria-label="Buscar">
+                    </form>
+
+                    <!-- Botones -->
+                    <div class="ms-lg-auto d-flex flex-column flex-lg-row gap-2 my-3 my-lg-0">
+                        <button class="btn btn-outline-light btn-cart">🛒</button>
+                        <button class="btn btn-outline-light btn-login">Iniciar Sesión</button>
+                        <button class="btn btn-primary btn-signup">Registrarse</button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="mezcla-main">
+<section class="mezcla-intro-wrap">
+    <div class="mezcla-intro">
+            <h1 class="mezcla-titulo">¿Por qué es importante mezclar y masterizar?</h1>
+            <p class="mezcla-descripcion">
+                La mezcla y el mastering son las etapas donde una canción pasa de ser una idea cruda a sonar
+                profesional. Aquí se equilibran volúmenes, se ordenan las frecuencias, se pulen las dinámicas y se
+                cuida el espacio estéreo para que cada elemento tenga su lugar. Un buen procesamiento hace que tu
+                música se escuche clara, potente y competitiva en cualquier sistema de audio. En <strong>TrackBazar</strong>
+                ofrecemos servicios de mezcla y mastering para que tus proyectos suenen con la calidad que merecen.
+            </p>
+    </div>
+
+    <!-- BARRA DIVISORIA -->
+    <div class="mezcla-divider"></div>
+</section>
+
+
+        <section class="mezcla-servicios">
+            <article class="servicio-card">
+                <img src="../assets/img/mezcla.jpg" alt="Mezcla profesional" class="servicio-img">
+                <h2 class="servicio-titulo">Mezcla profesional</h2>
+                <p class="servicio-texto">
+                    Enviás tus pistas por separado y nos encargamos de equilibrar volúmenes, paneos, compresión,
+                    ecualización y efectos. Ideal para artistas que quieren que su canción suene ordenada, limpia y
+                    lista para ser escuchada en cualquier sistema.
+                </p>
+            </article>
+
+            <article class="servicio-card">
+                <img src="../assets/img/mastering.jpg" alt="Mastering" class="servicio-img">
+                <h2 class="servicio-titulo">Mastering para distribución</h2>
+                <p class="servicio-texto">
+                    Trabajamos sobre tu mezcla final para darle el volumen adecuado, controlar la dinámica y adaptar el
+                    sonido a plataformas de streaming, radio o shows en vivo. Buscamos un resultado fuerte, claro y sin
+                    distorsión innecesaria.
+                </p>
+            </article>
+
+            <article class="servicio-card">
+                <img src="../assets/img/fullservice.jpg" alt="Mezcla y mastering completo" class="servicio-img">
+                <h2 class="servicio-titulo">Mezcla + Mastering completo</h2>
+                <p class="servicio-texto">
+                    Servicio integral para proyectos que necesitan todo el proceso: mezcla detallada y un mastering que
+                    cierre el paquete. Ideal para singles, EPs o álbumes que apuntan a un lanzamiento serio y cohesivo.
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <!-- FOOTER (opcional, igual al de otras páginas) -->
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="footer-logo">
+                <img src="../assets/img/logo.png" alt="Logo TrackBazar" class="logo-footer">
+                <h3>TrackBazar</h3>
+            </div>
+
+            <div class="footer-columna">
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="#">Cómo funciona</a></li>
+                    <li><a href="#">Precios</a></li>
+                    <li><a href="#">Documentación</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-columna">
+                <h4>Sobre</h4>
+                <ul>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                </ul>
+                <div class="redes-sociales">
+                    <a href="#"><img src="../assets/img/logo-x.jpg" alt="X"></a>
+                    <a href="#"><img src="../assets/img/logo-facebook.png" alt="Facebook"></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-copy">
+            <p>Copyright © 2025 TrackBazar</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous">
+    </script>
+
+</body>
+
+</html>
