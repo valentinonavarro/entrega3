@@ -1,0 +1,36 @@
+// =============================
+// ANIMACIÓN PARA TARJETAS
+// =============================
+
+// Duración general de animaciones
+$anim-speed: 0.35s;
+
+// Animación suave de “flotar”
+@keyframes float-card {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+// Estilo aplicado a tarjetas en toda tu web
+// (tarjeta-categoria, item-catalogo, insumo-card, evento-card, etc.)
+.tarjeta-categoria,
+.item-catalogo,
+.insumo-card,
+.evento-card {
+    transition: transform $anim-speed ease, box-shadow $anim-speed ease;
+
+    &:hover {
+        animation: float-card 1.6s ease-in-out infinite;
+        transform: scale(1.04);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+    }
+}

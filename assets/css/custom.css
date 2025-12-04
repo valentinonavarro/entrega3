@@ -1,0 +1,25 @@
+@keyframes float-card {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+.tarjeta-categoria,
+.item-catalogo,
+.insumo-card,
+.evento-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+.tarjeta-categoria:hover,
+.item-catalogo:hover,
+.insumo-card:hover,
+.evento-card:hover {
+  animation: float-card 1.6s ease-in-out infinite;
+  transform: scale(1.04);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.55);
+}/*# sourceMappingURL=custom.css.map */

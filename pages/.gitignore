@@ -1,2 +1,5 @@
 wireframe.pdf
 /node_modules/
+/assets/css/*.map
+/assets/scss/*.map
+.vscode/
