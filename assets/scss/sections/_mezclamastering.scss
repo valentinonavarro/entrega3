@@ -1,0 +1,92 @@
+// =======================================
+//   MEZCLA & MASTERING
+// =======================================
+
+// Delay base para cada servicio
+$mezcla-delay-step: 0.12s;
+
+
+// ------------------------------
+//  INTRO (FADE-IN + GRADIENT GLOBAL)
+// ------------------------------
+
+.mezcla-intro {
+    background: $gradient-mezcla;
+    border-radius: $radius-large;
+    box-shadow: $shadow-mid;
+    padding: 40px 50px;
+    text-align: center;
+
+    .mezcla-titulo {
+        @include fade-in(0.8s);
+        font-size: 50px;
+        font-weight: 700;
+        color: $color-light;
+    }
+
+    .mezcla-descripcion {
+        font-size: 17px;
+        color: $color-text-soft;
+        max-width: 850px;
+        margin: 0 auto;
+        line-height: 1.7;
+    }
+}
+
+
+// ------------------------------
+//  CONTENEDOR DE TARJETAS
+// ------------------------------
+
+.mezcla-servicios {
+    max-width: 900px;
+    margin: 0 auto 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 60px 0;
+
+
+    // Aplicar delay escalonado con bucle
+    @for $i from 1 through 6 {
+        .servicio-card:nth-child(#{$i}) {
+            animation-delay: $mezcla-delay-step * $i;
+        }
+    }
+}
+
+
+// ------------------------------
+//  TARJETA INDIVIDUAL
+// ------------------------------
+
+.servicio-card {
+    @include card-base; // mismo diseño base de tarjetas globales
+    @include fade-up(25px, 0.6s); // animación de entrada
+    @include hover-grow(1.02); // efecto hover elegante
+
+    padding-bottom: 20px;
+    text-align: center;
+
+    .servicio-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: $radius-medium $radius-medium 0 0;
+    }
+
+    .servicio-titulo {
+        padding: 40px 26px 10px;
+        font-size: 30px;
+        font-weight: 600;
+        color: $color-light;
+    }
+
+    .servicio-texto {
+        padding: 0 26px 26px;
+        font-size: 15px;
+        line-height: 1.6;
+        color: $color-text-soft;
+        font-style: italic;
+    }
+}

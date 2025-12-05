@@ -25,6 +25,7 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/custom.css" />
 </head>
 
 <body>
@@ -33,26 +34,46 @@
     <header>
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark header">
             <div class="container-fluid">
-
-                <!-- Logo -->
+                <!-- Logo + título -->
                 <a class="navbar-brand d-flex align-items-center" href="/index.html">
-                    <img src="../assets/img/logo.png" alt="Logo TrackBazar" class="logo me-2" />
+                    <img src="/assets/img/logo.png" alt="Logo TrackBazar" class="logo me-2">
                     <span class="titulo-pagina mb-0">TrackBazar</span>
                 </a>
 
-                <!-- Botón hamburguesa -->
+                <!-- MENÚ SECCIONES -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Secciones
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="/index.html">Inicio</a></li>
+                            <li><a class="dropdown-item" href="/pages/musica-instrumentales.html">Instrumentales</a>
+                            </li>
+                            <li><a class="dropdown-item" href="/pages/mezcla-mastering.html">Mezcla & Mastering</a></li>
+                            <li><a class="dropdown-item" href="/pages/musica-personalizada.html">Música
+                                    Personalizada</a></li>
+                            <li><a class="dropdown-item" href="/pages/eventos.html">Eventos</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+
+                <!-- Botón hamburguesa-->
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
                     data-bs-target="#navbarTrackBazar" aria-controls="navbarTrackBazar" aria-expanded="false"
                     aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
-                <!-- Contenido del menú -->
+                <!-- Contenido colapsable -->
                 <div class="collapse navbar-collapse" id="navbarTrackBazar">
 
                     <!-- Buscador -->
-                    <form class="d-flex ms-lg-3 my-3 my-lg-0">
-                        <input type="text" class="form-control barra-busqueda" placeholder="Buscar beats, música..." />
+                    <form class="d-flex my-3 my-lg-0" role="search">
+                        <input type="text" class="form-control barra-busqueda" placeholder="Buscar beats, música..."
+                            aria-label="Buscar">
                     </form>
 
                     <!-- Botones -->
@@ -151,42 +172,43 @@
         <!-- Línea divisoria -->
         <div class="musica-divider"></div>
 
-<section class="grabaciones-reales">
-    <div class="grabaciones-reales-inner">
+        <section class="grabaciones-reales">
+            <div class="grabaciones-reales-inner">
 
-        <h2 class="grabaciones-reales-titulo">Grabaciones reales</h2>
+                <h2 class="grabaciones-reales-titulo">Grabaciones reales</h2>
 
-        <p class="grabaciones-reales-descripcion">
-            Contamos con los mejores insumos, micrófonos e interfaces para dejar tus voces e instrumentos limpios,
-            profesionales y listos para cualquier proyecto.
-        </p>
+                <p class="grabaciones-reales-descripcion">
+                    Contamos con los mejores insumos, micrófonos e interfaces para dejar tus voces e instrumentos
+                    limpios,
+                    profesionales y listos para cualquier proyecto.
+                </p>
 
-        <!-- GRID de insumos -->
-        <div class="grabaciones-grid">
+                <!-- GRID de insumos -->
+                <div class="grabaciones-grid">
 
-            <div class="insumo-card">
-                <img src="../assets/img/insumo1.jpg" class="insumo-img" alt="Micrófonos">
-                <p class="insumo-nombre">Micrófonos Profesionales</p>
-            </div>
+                    <div class="insumo-card">
+                        <img src="../assets/img/insumo1.jpg" class="insumo-img" alt="Micrófonos">
+                        <p class="insumo-nombre">Micrófonos Profesionales</p>
+                    </div>
 
-            <div class="insumo-card">
-                <img src="../assets/img/insumo2.jpg" class="insumo-img" alt="Interfaces">
-                <p class="insumo-nombre">Interfaces de Audio</p>
-            </div>
+                    <div class="insumo-card">
+                        <img src="../assets/img/insumo2.jpg" class="insumo-img" alt="Interfaces">
+                        <p class="insumo-nombre">Interfaces de Audio</p>
+                    </div>
 
-            <div class="insumo-card">
-                <img src="../assets/img/insumo3.jpg" class="insumo-img" alt="Monitores">
-                <p class="insumo-nombre">Monitores de Estudio</p>
-            </div>
+                    <div class="insumo-card">
+                        <img src="../assets/img/insumo3.jpg" class="insumo-img" alt="Monitores">
+                        <p class="insumo-nombre">Monitores de Estudio</p>
+                    </div>
 
-            <div class="insumo-card">
-                <img src="../assets/img/insumo4.jpg" class="insumo-img" alt="Procesadores">
-                <p class="insumo-nombre">Procesadores Analógicos</p>
-            </div>
+                    <div class="insumo-card">
+                        <img src="../assets/img/insumo4.jpg" class="insumo-img" alt="Procesadores">
+                        <p class="insumo-nombre">Procesadores Analógicos</p>
+                    </div>
 
-        </div>
+                </div>
 
-</section>
+        </section>
 
         </section>
 

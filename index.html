@@ -26,6 +26,8 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+
 </head>
 
 <body>
@@ -48,8 +50,24 @@
             <!-- Contenido colapsable -->
             <div class="collapse navbar-collapse" id="navbarTrackBazar">
 
+                <!-- MENÚ SECCIONES -->
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Secciones
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="index.html">Inicio</a></li>
+                            <li><a class="dropdown-item" href="pages/musica-instrumentales.html">Instrumentales</a></li>
+                            <li><a class="dropdown-item" href="pages/mezcla-mastering.html">Mezcla & Mastering</a></li>
+                            <li><a class="dropdown-item" href="pages/musica-personalizada.html">Música Personalizada</a></li>
+                            <li><a class="dropdown-item" href="pages/eventos.html">Eventos</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
                 <!-- Buscador -->
-                <form class="d-flex ms-lg-3 my-3 my-lg-0" role="search">
+                <form class="d-flex my-3 my-lg-0" role="search">
                     <input type="text" class="form-control barra-busqueda"
                         placeholder="Buscar beats, música..." aria-label="Buscar">
                 </form>

@@ -1,0 +1,50 @@
+// ==========================================
+// VARIABLES GLOBALES — TRACKBAZAR
+// ==========================================
+
+// ---------- COLORS ----------
+$color-bg: #070707;
+$color-bg-dark: #0e0e0e;
+$color-bg-card: #111111;
+$color-light: #F1FAEE;
+$color-text-soft: #dddddd;
+
+$color-primary: #E63946;
+$color-primary-dark: #b82d39;
+
+// ---------- GRADIENTS ----------
+$gradient-red-dark: linear-gradient(135deg,
+        #0f0101 0%,
+        #130606 40%,
+        #000000 100%);
+
+$gradient-mezcla: linear-gradient(135deg,
+        #1a0000 0%,
+        #390000 40%,
+        #5e0000 100%);
+
+// ---------- SHADOWS ----------
+$shadow-soft: 0 2px 6px rgba(0, 0, 0, 0.35);
+$shadow-mid: 0 4px 10px rgba(0, 0, 0, 0.45);
+$shadow-hard: 0 6px 14px rgba(0, 0, 0, 0.55);
+
+// ---------- TRANSITIONS ----------
+$trans-fast: 0.18s;
+$trans-normal: 0.28s;
+$trans-slow: 0.45s;
+
+// ---------- BORDER RADII ----------
+$radius-small: 6px;
+$radius-medium: 10px;
+$radius-large: 14px;
+
+// ---------- BREAKPOINTS ----------
+$break-mobile: 480px;
+$break-tablet: 768px;
+$break-laptop: 992px;
+$break-desktop: 1200px;
+
+// ---------- Z-INDEX ----------
+$z-header: 100;
+$z-overlay: 50;
+$z-content: 10;

@@ -1,0 +1,111 @@
+// =======================================
+//   MÚSICA PERSONALIZADA
+// =======================================
+
+// Delay base para animaciones escalonadas
+$mp-delay-step: 0.12s;
+
+
+// ------------------------------
+//  TARJETA PRINCIPAL
+// ------------------------------
+
+.tarjeta-musica {
+    @include card-base;
+    @include fade-up(20px, 0.7s);
+
+    background: radial-gradient(circle at top,
+            rgba($color-primary, 0.22),
+            $color-bg-card 55%);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+
+    padding: 22px 22px 30px;
+    text-align: center;
+
+    .tarjeta-img {
+        width: 100%;
+        border-radius: $radius-small;
+        box-shadow: $shadow-soft;
+        margin-bottom: 18px;
+        object-fit: cover;
+    }
+
+    .tarjeta-titulo {
+        font-size: 28px;
+        font-weight: 600;
+        color: $color-light;
+        margin-bottom: 10px;
+    }
+
+    .tarjeta-texto {
+        font-size: 15px;
+        color: $color-text-soft;
+        line-height: 1.6;
+        font-style: italic;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+}
+
+
+// ------------------------------
+//  CONTENEDOR DE INSUMOS
+// ------------------------------
+
+.insumos-grid {
+    margin-top: 60px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    // Delay escalonado automático
+    @for $i from 1 through 8 {
+        .insumo-card:nth-child(#{$i}) {
+            animation-delay: $mp-delay-step * $i;
+        }
+    }
+}
+
+
+// ------------------------------
+//  TARJETA DE INSUMO INDIVIDUAL
+// ------------------------------
+
+.insumo-card {
+    @include card-base;
+    @include hover-grow(1.02);
+    @include fade-up(20px, 0.6s);
+
+    padding-bottom: 22px;
+    overflow: hidden;
+
+    .insumo-img {
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+        border-radius: $radius-large $radius-large 0 0;
+    }
+
+    .insumo-nombre {
+        font-size: 22px;
+        font-weight: 600;
+        margin-top: 16px;
+        padding: 0 24px;
+        color: $color-light;
+    }
+
+    .insumo-descripcion {
+        font-size: 14px;
+        color: $color-text-soft;
+        padding: 0 24px 16px;
+        line-height: 1.5;
+    }
+}

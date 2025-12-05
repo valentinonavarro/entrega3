@@ -1,0 +1,85 @@
+// ==========================================
+// MIXINS GLOBALES — TRACKBAZAR
+// ==========================================
+
+// ---------- ANIMACIONES GENÉRICAS ----------
+@mixin fade-up($distance: 20px, $duration: 0.6s, $delay: 0s) {
+    opacity: 0;
+    transform: translateY($distance);
+    animation: fadeUp $duration ease forwards;
+    animation-delay: $delay;
+
+    @keyframes fadeUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+@mixin fade-in($duration: 0.7s, $delay: 0s) {
+    opacity: 0;
+    animation: fadeIn $duration ease forwards;
+    animation-delay: $delay;
+
+    @keyframes fadeIn {
+        to {
+            opacity: 1;
+        }
+    }
+}
+
+@mixin slide-in-left($distance: 40px, $duration: 0.7s, $delay: 0s) {
+    opacity: 0;
+    transform: translateX(-$distance);
+    animation: slideInLeft $duration ease forwards;
+    animation-delay: $delay;
+
+    @keyframes slideInLeft {
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+}
+
+// ---------- HOVER UTILS ----------
+@mixin hover-grow($scale: 1.05) {
+    transition: transform $trans-normal ease, box-shadow $trans-normal ease;
+
+    &:hover {
+        transform: scale($scale);
+        box-shadow: $shadow-hard;
+    }
+}
+
+// ---------- GLASS EFFECT ----------
+@mixin glass($blur: 12px, $alpha: 0.22) {
+    backdrop-filter: blur($blur);
+    background-color: rgba(255, 255, 255, $alpha);
+}
+
+// ---------- MEDIA QUERIES ----------
+@mixin mobile {
+    @media (max-width: $break-mobile) {
+        @content;
+    }
+}
+
+@mixin tablet {
+    @media (max-width: $break-tablet) {
+        @content;
+    }
+}
+
+@mixin laptop {
+    @media (max-width: $break-laptop) {
+        @content;
+    }
+}
+
+@mixin desktop {
+    @media (min-width: $break-desktop) {
+        @content;
+    }
+}
